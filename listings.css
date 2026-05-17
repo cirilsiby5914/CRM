@@ -1,0 +1,115 @@
+/* Listings Page Styles */
+.listings-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 16px;
+}
+
+.listing-card {
+    background: var(--bg-surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    transition: var(--transition);
+    cursor: pointer;
+}
+
+.listing-card:hover {
+    border-color: var(--border-hover);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+.listing-img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    background: var(--bg-overlay);
+    position: relative;
+    overflow: hidden;
+}
+
+.listing-img-placeholder {
+    width: 100%;
+    height: 160px;
+    background: linear-gradient(135deg, var(--bg-overlay), var(--bg-elevated));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+    font-size: 36px;
+}
+
+.listing-status-badge {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 99px;
+}
+
+.listing-status-badge.active {
+    background: rgba(16, 185, 129, 0.2);
+    color: var(--success);
+}
+
+.listing-status-badge.sold {
+    background: rgba(100, 116, 139, 0.2);
+    color: var(--text-muted);
+}
+
+.listing-status-badge.expired {
+    background: rgba(239, 68, 68, 0.2);
+    color: var(--danger);
+}
+
+.listing-body {
+    padding: 14px;
+}
+
+.listing-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 4px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.listing-price {
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--success);
+    margin-bottom: 10px;
+    letter-spacing: -0.5px;
+}
+
+.listing-platforms {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 10px;
+}
+
+.listing-stats {
+    display: flex;
+    gap: 14px;
+}
+
+.listing-stat {
+    display: flex;
+    flex-direction: column;
+}
+
+.listing-stat-val {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.listing-stat-key {
+    font-size: 10px;
+    color: var(--text-muted);
+}
